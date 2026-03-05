@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Coverage
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.tox/
+
+# Virtual Environments
+venv/
+.env/
+env/
+ENV/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# Project Specific
+data/
+*.pdf
